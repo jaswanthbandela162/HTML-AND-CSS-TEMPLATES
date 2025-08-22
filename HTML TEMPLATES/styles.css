@@ -1,0 +1,88 @@
+.container{
+    position: relative;
+    
+}
+img{
+    width: 100%;
+    margin: auto;
+}
+span{
+    background-color:rgba(0, 0, 0, 0.75);
+    padding: 15px;
+}
+h3{
+    color: white;
+    position: absolute;
+    top: 375px;
+    left: 575px;
+    margin: auto;
+    font-size: xx-large;
+}
+.projects-container {
+    /* border: 2px solid black; */
+    height: 300px;
+    font-size: 0; 
+    box-sizing: border-box;
+   
+}
+
+
+.Summer-House {
+    display: inline-block;
+    width: 25%; 
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.Summer-House img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.projects-container2{
+    /* border: 2px solid black; */
+    height: 300px;
+    font-size: 0;
+    box-sizing: border-box;
+}
+.Summer-House2{
+    display: inline-block;
+    width: 25%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+}
+.Summer-House2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.Summer-House h4{
+    position: absolute;
+    top: 10px;   
+    margin: auto;
+    padding: 5px 10px;
+    background-color: rgba(0,0,0,0.5); 
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+}
+.Summer-House2 h4{
+    position: absolute;
+    top: 10px;   
+    margin: auto;
+    padding: 5px 10px;
+    background-color: rgba(0,0,0,0.5); 
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+}
+.about p {
+    padding: 30px 0px 30px 0px;
+    font-family: cursive;
+}

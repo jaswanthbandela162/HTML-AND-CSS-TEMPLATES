@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TGRTC BUS PASS</title>
+</head>
+<body>
+
+
+  <center>
+  <div style="width: 700px; background-color: #8CCDEB; padding: 15px; border-radius: 5px;">
+    <img src="./bus png.png" alt="logo" height="100" width="100">
+
+    <h3 style="color: blue;">TELANGANA STATE ROAD TRANSPORT CORPORATION</h3>
+    <h2>GENERAL BUS PASS APPLICATION</h2>
+  </div>
+    </center>
+
+
+  <form action="">
+    <div align="center">
+        <fieldset style="width: 600px; text-align: left;">
+      <legend>Applicant Details</legend>
+      <table>
+        <tr>
+          <td>Name:</td>
+          <td><input type="text" name="name" id="name"></td>
+          <td>Father's/Guardian's Name:</td>
+          <td><input type="text" name="guardian" id="guardian"></td>
+        </tr>
+        <tr>
+            <td>Date of Birth:</td>
+            <td><input type="date" name="dob"></td>
+            <td>Gender:</td>
+            <td>
+              <input type="radio" name="gender" id="male"><label for="male">Male</label>
+              <input type="radio" name="gender" id="female"><label for="female">Female</label>
+            </td>
+        </tr>
+        <tr>
+          <td>Age as on:</td>
+          <td>
+            <input type="checkbox" id="years"><label for="years">Year(s)</label>
+            <input type="checkbox" id="months"><label for="months">Month(s)</label>
+            <input type="checkbox" id="days"><label for="days">Day(s)</label>
+          </td>
+          <td>Aadhar No:</td>
+          <td><input type="tel" name="aadhar"></td>
+        </tr>
+        <tr>
+          <td>WhatsApp No:</td>
+          <td><input type="tel" name="whatsapp"></td>
+          <td>Email:</td>
+          <td><input type="email" name="email"></td>
+        </tr>
+        <tr>
+          <td>Photo</td>
+          <td><input type="file" name="photo" id="photo"></td>
+        </tr>
+      </table>
+    </fieldset>
+    </div>
+    
+  <div align="center">
+    <fieldset style="width: 640px; text-align: left;">
+      <legend>Residential Address Details</legend>
+      <table>
+        <tr>
+          <td>Applicant's Address:</td>
+          <td><textarea name="address" id="address" rows="3" cols="20"></textarea></td>
+          <td>District:</td>
+          <td>
+            <select name="district" id="district">
+              <option value="" selected disabled>Select</option>
+              <option value="HYDERABAD">HYDERABAD</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Mandal:</td>
+          <td>
+            <select name="mandal" id="mandal">
+              <option value="" selected disabled>Select</option>
+              <option value="HYDERABAD">HYDERABAD</option>
+            </select>
+          </td>
+          <td>Village:</td>
+          <td>
+            <select name="village" id="village">
+              <option value="" selected disabled>Select</option>
+              <option value="HYDERABAD">HYDERABAD</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Pincode:</td>
+          <td><input type="text" name="pincode" id="pincode"></td>
+        </tr>
+      </table>
+    </fieldset>
+
+</div>
+<div align="center">
+    <fieldset style="width: 640px; text-align: left;">
+      <legend>Pass Type Details</legend>
+      <table>
+        <tr>
+          <td>City:</td>
+          <td>
+            <select name="city" id="city">
+              <option value="" selected disabled>Select</option>
+              <option value="HYDERABAD">HYDERABAD</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Pass Type:</td>
+          <td>
+            <select name="passType" id="passType">
+              <option value="" selected disabled>Select</option>
+              <option value="GREATER">GREATER PASS</option>
+              <option value="GENERAL">GENERAL ORDINARY ROUTE PASS</option>
+              <option value="ORDINARY">ORDINARY PASS</option>
+              <option value="EXPRESS">METRO EXPRESS PASS</option>
+              <option value="METRO">METRO PASS</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+</div>
+    
+
+    
+    <div align="center">
+        <fieldset style="width: 640px; text-align: left;">
+      <legend>Mode of Payment & Pass Collection</legend>
+      <table>
+        <tr>
+          <td>Payment Mode:</td>
+          <td>
+            <select name="paymentMode" id="paymentMode">
+              <option value="" selected disabled>Select Payment Mode</option>
+              <option value="counter">Payment at Counter</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Pass Delivery Mode:</td>
+          <td>
+            <select name="deliveryMode" id="deliveryMode">
+              <option value="" selected disabled>Select Pass Delivery Mode</option>
+              <option value="counter">At Counter</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Center at which you want to Collect Pass:</td>
+          <td>
+            <select name="collectionCenter" id="collectionCenter">
+              <option value="" selected disabled>Select</option>
+              <option value="AIBS">RTC AIBS</option>
+              <option value="AIRPORT">RTC AIRPORT</option>
+              <option value="BORABANDA">RTC BORABANDA</option>
+              <option value="KUKATPALLY">RTC KUKATPALLY</option>
+              <option value="KPHB">RTC KPHB</option>
+              <option value="UPPAL">RTC UPPAL</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+    </div>
+    
+
+    <center>
+      <img src="./Captcha.png" alt="Captcha Image" width="200" height="50">
+      <img src="./Refresh.gif" alt="Refresh Captcha" width="200" height="50"><br><br>
+      <input type="text" placeholder="Enter Captcha">
+    </center><br>
+
+    <center>
+      <input type="submit" value="Submit">
+    </center>
+
+  </form>
+
+</body>
+</html>
